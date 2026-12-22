@@ -70,9 +70,13 @@
 
 <br/>
 
+<div align="center">
+
 **AI Engineer** at [Gradiant](https://www.gradiant.org) · Part-time · Hybrid (Vigo, Spain) · September 2026 – October 2026
 
 Robustness evaluation of a computer vision model against black-box adversarial attacks.
+
+</div>
 
 ---
 

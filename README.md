@@ -65,6 +65,18 @@
 ---
 
 <div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=2000&color=00D4FF&center=true&vCenter=true&width=900&lines=AI+Engineer+%E2%80%93+Gradiant;Professional+Experience+%E2%80%93+Vigo%2C+Spain" alt="AI Engineer at Gradiant" />
+</div>
+
+<br/>
+
+**AI Engineer** at [Gradiant](https://www.gradiant.org) · Part-time · Hybrid (Vigo, Spain) · September 2026 – October 2026
+
+<!-- Describe here what you did: project, your tasks, tools used and results. -->
+
+---
+
+<div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&pause=2000&color=00D4FF&center=true&vCenter=true&width=900&lines=Agile+Software+Development+Project+%E2%80%93+International+Collaboration;COIL+Project+%E2%80%93+Seneca+Polytechnic+%C3%97+UDC" alt="International Collaboration" />
 </div>
 

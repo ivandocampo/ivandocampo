@@ -72,11 +72,7 @@
 
 **AI Engineer** at [Gradiant](https://www.gradiant.org) · Part-time · Hybrid (Vigo, Spain) · September 2026 – October 2026
 
-Robustness evaluation of a computer vision model against black-box adversarial attacks, within the Security & Privacy area.
-
-Designed and implemented a reproducible evaluation pipeline, running GPU experiments to assess decision-based and score-based attacks, image preprocessing defenses and adaptive attack scenarios. Worked in an agile team, with code reviews through pull requests, technical documentation and presentations to the department.
-
-**Tools:** Python, Adversarial Robustness Toolbox (ART), Foolbox, ONNX Runtime, OpenCV, NumPy, scikit-learn, Docker, uv, Git, Jira
+Robustness evaluation of a computer vision model against black-box adversarial attacks.
 
 ---
 

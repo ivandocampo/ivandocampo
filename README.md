@@ -106,6 +106,7 @@ The project focused on developing a digital solution simulating a professional e
 | NVIDIA | Building a Brain in 10 Minutes |
 | NVIDIA | Introduction to Networking |
 | Seneca Polytechnic | International Collaboration for Agile Software Development |
+| Xunta de Galicia | Certificado de Lingua Galega – CELGA 4 (C1) |
 | Cambridge English | Preliminary English Test (B1) |
 
 </div>
